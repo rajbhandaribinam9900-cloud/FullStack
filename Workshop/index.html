@@ -1,136 +1,115 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-
-  <!-- EXERCISE 10 -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Sarayu Gautam</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Learning Resource Platform</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <header>
+        <h1>Study Space</h1>
+        <nav aria-label="main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#course">Courses</a></li>
+                <li><a href="#resource">Resources</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="page">
+        <main>
+            <section id="home">
+                <h2>Welcome Students to Study Space</h2>
+                <p>Study Space provides Professional Tutoring with online class, notes, resources and course related resources for BCS.</p>
+            </section>
 
-  <header class="site-header">
-    <nav>
+            <section id="course">
+                <h2>Popular Courses</h2>
+            </section>
+                <article>
+                    <h3>Full Stack Development</h3>
+                    <p>Learn Full Stack Development with the best Professors.</p>
+                </article>
 
-      <a href="#" class="logo">Sarayu <span>Gautam</span></a>
+                <article>
+                    <h3>Object Oriented Programming</h3>
+                    <p>Learn Object Oriented Programming with the best Professors.</p>
+                </article>
 
-      <ul class="nav-links">
-        <li><a href="#work">Work</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#teaching">Teaching</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+                <article>
+                    <h3>Concepts and Technologies of AI</h3>
+                    <p>Learn Concepts and Technologies of AI with the best Professors.</p>
+                </article>
 
-  <main>
+            <section id="resource">
+                <h2>Study Resorces</h2>
+                <p>Useful materials are provided below.</p>
 
-    <div class="content">
+                <figure>
+                    <img src="https://imgs.search.brave.com/TkaUw06hS-dxc49S0SK9DrC6ORcZha3ZxuEqS9OZTdg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/a2VlbmVzeXN0ZW1z/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/ZnVsbC1zdGFjay1k/ZXZlbG9wbWVudC13/aGF0LWl0LWlzLWFu/ZC13aHktaXQtbWF0/dGVycy1mb3ItZXZl/X19mdWxsLXN0YWNr/LWRldmVsb3Blci13/OTAwLmpwZw" alt="Full Stack Resorces">
+                    <figcaption>Full Stack Development</figcaption>
+                </figure>
 
-      <section class="hero">
-        <img src="images/hero.svg" alt="Abstract geometric composition">
-        <div class="hero-text">
-          <p class="eyebrow">Full stack / Kathmandu</p>
-          <h1>Sarayu Gautam</h1>
-          <p>I build small web tools that solve one problem properly, and
-             I teach other people how to build them too.</p>
-          <a href="#work" class="button">Selected work</a>
-        </div>
-      </section>
+                <figure>
+                    <img src="https://imgs.search.brave.com/JOXtVkvo-TRWfASproFy6yS31vzbnp6x6KkJhDsw3VU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZW5n/LnVpYy5lZHUvd3At/Y29udGVudC91cGxv/YWRzL3NpdGVzLzEw/MTkvMjAyMy8xMi9V/SUMtTUVORy1BSS1H/cmFwaGljLTEwOTB4/MTA5MC5qcGc" alt="AI Resorces">
+                    <figcaption>Concept and Technologies of AI</figcaption>
+                </figure>
 
-      <section class="gallery-section" id="work">
-        <h2>Selected work</h2>
+                <figure>
+                    <img src="https://imgs.search.brave.com/ZZ46cxxUREuZVLT47D1Q6Q7JY-qn03S8MG1mTLLarkw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTMz/NDc2ODE5MC92ZWN0/b3Ivb29wLW9iamVj/dC1vcmllbnRlZC1w/cm9ncmFtbWluZy1h/Y3JvbnltLmpwZz9z/PTYxMng2MTImdz0w/Jms9MjAmYz1zckNv/UHZLOGVnaWxrbDVq/ZU5OVnExZGNqcGdn/akVBcmI2eFBhZ1pJ/ZFAwPQ" alt="OOP Resorces">
+                    <figcaption>Object Oreinted Programming</figcaption>
+                </figure>
+            </section>
 
-        <div class="gallery">
+            <section id="media">
+                <h2>Multimedia Learning</h2>
 
-          <article class="card feature">
-            <img src="images/card-1.svg" alt="">
-            <div class="card-body">
-              <p class="card-meta"><span>01</span>PHP / MySQL</p>
-              <h3>Marks Ledger</h3>
-              <p>A gradebook that replaced fourteen spreadsheets. Handles
-                 four modules, six assessment points, and one very
-                 opinionated export format.</p>
-              <a href="#" class="card-link">Read more</a>
-            </div>
-          </article>
+                <video src=".\sample-10s-360p.mp4" controls width="100%">
+                </video>
 
-          <article class="card">
-            <img src="images/card-2.svg" alt="">
-            <div class="card-body">
-              <p class="card-meta"><span>02</span>JavaScript</p>
-              <h3>Route 27</h3>
-              <p>Bus timings for the route I actually take.</p>
-              <a href="#" class="card-link">Read more</a>
-            </div>
-          </article>
+                <p>Watch the short introductory video on "Full Stack Development".</p>
 
-          <article class="card">
-            <img src="images/card-3.svg" alt="">
-            <div class="card-body">
-              <p class="card-meta"><span>03</span>PHP</p>
-              <h3>Load Shedding</h3>
-              <p>Area schedules, searchable, with no adverts on it.</p>
-              <a href="#" class="card-link">Read more</a>
-            </div>
-          </article>
+                <audio src=".\tone-test.mp3" controls></audio>
 
-          <article class="card">
-            <img src="images/card-4.svg" alt="">
-            <div class="card-body">
-              <p class="card-meta"><span>04</span>CSS</p>
-              <h3>Type Tester</h3>
-              <p>Devanagari and Latin side by side, at real sizes.</p>
-              <a href="#" class="card-link">Read more</a>
-            </div>
-          </article>
+                <p>Listen to our latest podcast episode on “Full Stack Development”.</p>
+            </section>
 
-          <article class="card">
-            <img src="images/card-5.svg" alt="">
-            <div class="card-body">
-              <p class="card-meta"><span>05</span>JavaScript</p>
-              <h3>Momo Index</h3>
-              <p>Every momo place near the college, ranked properly.</p>
-              <a href="#" class="card-link">Read more</a>
-            </div>
-          </article>
+        </main>
+        <aside id="sidebar">
+            <h2>Quick Links</h2>
+            <nav aria-label="sidebar navigation">
+                <ul>
+                    <li><a href="#home">Home Overview</a></li>
+                    <li><a href="#course">All Courses</a></li>
+                    <li><a href="#resource">Resources Library</a></li>
+                    <li><a href="#media">Multimedia Hub</a></li>
+                    <li><a href="#about">About Study Space</a></li>
+                </ul>
+            </nav>
 
-        </div>
-      </section>
+            <h3>About the Platform</h3>
+            <p>Study Space is a free, open‑access learning hub for BCS students. </p>
+            <ul>
+                <li>Downloadable lecture notes</li>
+                <li>Interactive coding Space</li>
+                <li>Discussion with Tutors</li>
+                <li>Video and Audio of Courses</li>
+            </ul>
 
+            <h3>Helpful Resources</h3>
+            <p>Explore these external guides to deepen your knowledge:</p>
+            <ul>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML">MDN HTML Reference</a></li>
+                <li><a href="https://www.w3schools.com/css/">CSS Tutorial – W3Schools</a></li>
+                <li><a href="https://www.freecodecamp.org/">FreeCodeCamp – Full‑Stack Curriculum</a></li>
+                <li><a href="https://www.coursera.org/learn/machine-learning">Coursera: Machine Learning</a></li>
+            </ul>
+        </aside>
     </div>
-
-    <aside id="about">
-      <h2>About</h2>
-
-      <figure>
-        <img src="images/profile.svg" alt="Abstract portrait mark">
-        <figcaption>Sarayu Gautam, Kathmandu.</figcaption>
-      </figure>
-
-      <p>I teach full stack web development at Herald College Kathmandu
-         and build things in PHP and JavaScript the rest of the time.</p>
-
-      <h3 id="teaching">Teaching</h3>
-      <dl class="meta-list">
-        <dt>Module</dt>
-        <dd>5CS045 Full Stack Web Development</dd>
-        <dt>Prerequisite</dt>
-        <dd>Internet Software Architecture</dd>
-        <dt>Term</dt>
-        <dd>Twelve weeks, one project</dd>
-      </dl>
-    </aside>
-
-  </main>
-
-  <footer id="contact">
-    <p>Herald College Kathmandu</p>
-    <p class="footer-mail"><a href="#">sarayu@example.com</a></p>
-    <small>Built for 5CS045 Full Stack Web Development, Week 1.</small>
-  </footer>
-
+    <footer>
+        <p>© 2026 Study Space – All Rights Reserved</p>
+    </footer>
 </body>
 </html>
